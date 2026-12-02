@@ -1,18 +1,18 @@
 {
   "version": "0.8.8",
-  "notes": "- 新增「智能抠图」功能，支持透明 PNG / WebP。\n- 支持自动、黑色、白色外观。\n- 新增序列帧抽帧和内存帧缓存。\n- 动效制作支持 WebP、APNG、GIF 和 Lottie。\n- 压缩、格式转换和序列帧支持尺寸调整。\n- 支持精确输入压缩质量。\n- 完善在线更新及 Windows 适配。\n- 序列帧新增 Lottie 输出。\n- 优化格式转换及文件导入提示。",
-  "pub_date": "2026-12-01T16:39:16.615Z",
+  "notes": "- 新增「智能抠图」功能：支持一键批量去除背景并导出透明 PNG / WebP，首次使用按需下载离线 AI 模型，本地运行、保护隐私。\n- 新增「外观切换」功能：支持「自动（跟随系统）」、「黑色」、「白色」三种外观模式。\n- 新增序列帧「抽帧」功能与内存帧缓存，切换预览更流畅。\n- 新增「动效制作（Beta）」功能：内置音波、扫光、彩带和声波纹四种动效，支持导出 WebP、APNG、GIF 和 Lottie 动画。\n- 压缩、格式转换和序列帧新增「尺寸调整」：支持 0.5x、0.75x、1x、1.5x、2x 五档等比例缩放；新增自定义宽高，设置单边时按原图比例缩放，设置宽高时居中裁剪。\n- 压缩质量支持手动输入精确百分比，也可使用方向键微调。\n- 完善在线自动更新：支持国内镜像加速下载、后台定期检查、稍后提醒和取消下载。\n- 完善 Windows 适配及在线升级支持，修复部分情况下无法检测到更新的问题。\n- 序列帧新增 Lottie 输出，可将图片帧合成为自包含的动画 JSON。\n- 优化格式转换的兼容性提示及文件导入提示。\n- 格式转换新增 Lottie 输出，支持 GIF、动态 WebP 和 APNG，并保留帧时长。",
+  "pub_date": "2026-12-02T03:34:44.855Z",
   "platforms": {
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb01UbzhFTVBaZ3J3Y0dLSms5SkZJOXhvNFZYTy9lVHJGNmFGUENSVnQzZ245R2E4cXJIemc4T3krdXJEb1NKOEs2dEFqOUYyM3hyR2hzUkM3YmJvQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzMTUzCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClpJMURaZzF0aTQzSkozSHNaaWlOeHZaWTRVNnNmOGRTNERjc2tSQ1pxbW1iSUhwNGVMUkRySkpUaW9ibEUySFp6VzlhNmtTdjN4ZC91K3lLMkxMbkJRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb015WXJiTURrNVVrZ1dVT2JGdWp1dzFUdVN4YzhJZTBqZUpudjJWbUxNTGltMVp5SXFUL0tnZVdTcUwrekVUUTdDQWttUVZBSlIzMjRYd3JPUFFOUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgyNDgzCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CmdtK0oxK1pwK2NiQXlYNFFZdnFrMloybEppOW5PTTNYN1dqMEx5SFJsOUttT1ZGbThlMkE3Z1dzUmZrUHgvK21HdWppd2FCZnkyemRIdytFaVl0eUF3PT0K",
       "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.8/PicCute.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb01UbzhFTVBaZ3J3Y0dLSms5SkZJOXhvNFZYTy9lVHJGNmFGUENSVnQzZ245R2E4cXJIemc4T3krdXJEb1NKOEs2dEFqOUYyM3hyR2hzUkM3YmJvQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzMTUzCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClpJMURaZzF0aTQzSkozSHNaaWlOeHZaWTRVNnNmOGRTNERjc2tSQ1pxbW1iSUhwNGVMUkRySkpUaW9ibEUySFp6VzlhNmtTdjN4ZC91K3lLMkxMbkJRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb015WXJiTURrNVVrZ1dVT2JGdWp1dzFUdVN4YzhJZTBqZUpudjJWbUxNTGltMVp5SXFUL0tnZVdTcUwrekVUUTdDQWttUVZBSlIzMjRYd3JPUFFOUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgyNDgzCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CmdtK0oxK1pwK2NiQXlYNFFZdnFrMloybEppOW5PTTNYN1dqMEx5SFJsOUttT1ZGbThlMkE3Z1dzUmZrUHgvK21HdWppd2FCZnkyemRIdytFaVl0eUF3PT0K",
       "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.8/PicCute.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb01UbzhFTVBaZ3J3Y0dLSms5SkZJOXhvNFZYTy9lVHJGNmFGUENSVnQzZ245R2E4cXJIemc4T3krdXJEb1NKOEs2dEFqOUYyM3hyR2hzUkM3YmJvQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzMTUzCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClpJMURaZzF0aTQzSkozSHNaaWlOeHZaWTRVNnNmOGRTNERjc2tSQ1pxbW1iSUhwNGVMUkRySkpUaW9ibEUySFp6VzlhNmtTdjN4ZC91K3lLMkxMbkJRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb015WXJiTURrNVVrZ1dVT2JGdWp1dzFUdVN4YzhJZTBqZUpudjJWbUxNTGltMVp5SXFUL0tnZVdTcUwrekVUUTdDQWttUVZBSlIzMjRYd3JPUFFOUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgyNDgzCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CmdtK0oxK1pwK2NiQXlYNFFZdnFrMloybEppOW5PTTNYN1dqMEx5SFJsOUttT1ZGbThlMkE3Z1dzUmZrUHgvK21HdWppd2FCZnkyemRIdytFaVl0eUF3PT0K",
       "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.8/PicCute.app.tar.gz"
     }
   }
