@@ -1,23 +1,19 @@
 {
-  "version": "0.8.9",
-  "notes": "- 新增 GIF、动态 WebP 和 APNG 转 Lottie，保留原始帧时长，并将全部素材嵌入 JSON。\r\n- 修复向源文件目录导出失败的问题。缺少写入权限时，应用会引导你选择目标文件夹。\r\n- 修复 APNG 转 GIF、WebP 或重新导出 APNG 时只保留首帧的问题。\r\n- 修复 GIF 转 WebP 后的逐帧时长偏差。\r\n- 透明图片转 JPG 时会以白色填充透明区域，并保留半透明边缘的过渡。",
-  "pub_date": "2026-12-03T09:14:40.919Z",
+  "version": "0.9.0",
+  "notes": "- 新增视频格式转换。支持导入 MP4、MOV、M4V 和 WebM，导出 PNG 序列帧、动态 WebP、GIF、APNG 或 Lottie。\n- 视频按 30 帧/秒采样，画面等比缩放至长边最多 1080 像素。PNG 序列按顺序编号并保存到文件夹。\n- GIF、动态 WebP 和 APNG 转 Lottie 时，内嵌图像也按比例缩放至长边最多 1080 像素。",
+  "pub_date": "2026-12-08T05:41:03.042Z",
   "platforms": {
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0l4Z0tmL0ZQZllGQkF6b1pRR2YrVnpFcVdvN2drUElHdUYwR1BSTitodHd1NlVBNTd6Z2svbFhUTGUvSVlpTS91V3lXMGdLYVRXcTJpM3N5M1hGN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg3ODAxCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6Cnk2S1IrL2pSd1F0eHJaRmFCMlN0czZWbTE4RGF1Wmc2NFR6N2NWQ0dsVmt0TmFtSTFKcTMvbVYzS3IrTGtiVXdaZjg2MW9lVyt2VzZHS2ludjNHd0RnPT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.9/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0k2RXh0cUxacmZYRjZlYjJwek5BVy8rdjYzZnZkRnFTSkRSN1RMZ3dVWHBqNG50enFFZitXUWtiWGRBQTVTbTJHNEhYTWpTVjhmaUpJdkFDNGxXTXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NDYwCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClhpcUhiN09CenJUNE9xaE5CZFlTZ3AveVZBYk5xMVJnMDhpZThNY0lFSXdzNjIybklkTXZNRVEzTDZhZmVrNWdiR2JIdm9nTyt0OW5zUmtqK0o5L0R3PT0K",
+      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.0/PicCute.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0l4Z0tmL0ZQZllGQkF6b1pRR2YrVnpFcVdvN2drUElHdUYwR1BSTitodHd1NlVBNTd6Z2svbFhUTGUvSVlpTS91V3lXMGdLYVRXcTJpM3N5M1hGN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg3ODAxCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6Cnk2S1IrL2pSd1F0eHJaRmFCMlN0czZWbTE4RGF1Wmc2NFR6N2NWQ0dsVmt0TmFtSTFKcTMvbVYzS3IrTGtiVXdaZjg2MW9lVyt2VzZHS2ludjNHd0RnPT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.9/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0k2RXh0cUxacmZYRjZlYjJwek5BVy8rdjYzZnZkRnFTSkRSN1RMZ3dVWHBqNG50enFFZitXUWtiWGRBQTVTbTJHNEhYTWpTVjhmaUpJdkFDNGxXTXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NDYwCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClhpcUhiN09CenJUNE9xaE5CZFlTZ3AveVZBYk5xMVJnMDhpZThNY0lFSXdzNjIybklkTXZNRVEzTDZhZmVrNWdiR2JIdm9nTyt0OW5zUmtqK0o5L0R3PT0K",
+      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.0/PicCute.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0l4Z0tmL0ZQZllGQkF6b1pRR2YrVnpFcVdvN2drUElHdUYwR1BSTitodHd1NlVBNTd6Z2svbFhUTGUvSVlpTS91V3lXMGdLYVRXcTJpM3N5M1hGN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg3ODAxCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6Cnk2S1IrL2pSd1F0eHJaRmFCMlN0czZWbTE4RGF1Wmc2NFR6N2NWQ0dsVmt0TmFtSTFKcTMvbVYzS3IrTGtiVXdaZjg2MW9lVyt2VzZHS2ludjNHd0RnPT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.9/PicCute.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0hORk9UMjVsNEFvRmZ2SXF5VWRIOWYvaHFlVzZyT3JUZHZ1cHVPdndlQXJ0VGo5OHNPelVaTnpuTVBlWWwyV1BxazZ5eFJVZXhGTHZjRVRIazVGR1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5Mjc2CWZpbGU6UGljQ3V0ZV8wLjguOV94NjQtc2V0dXAuZXhlCjNEQzRGeXFwRTFaeHE3UlFTNWkrdjg5SUFZTjlHakNCTWswcnQxQVNuL094TzR4dlduaXFFMjZ2TmRPVEtBTVRSSHAycWhObnU1VW1wdHFhSUprMERnPT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.8.9/PicCute_0.8.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0k2RXh0cUxacmZYRjZlYjJwek5BVy8rdjYzZnZkRnFTSkRSN1RMZ3dVWHBqNG50enFFZitXUWtiWGRBQTVTbTJHNEhYTWpTVjhmaUpJdkFDNGxXTXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NDYwCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClhpcUhiN09CenJUNE9xaE5CZFlTZ3AveVZBYk5xMVJnMDhpZThNY0lFSXdzNjIybklkTXZNRVEzTDZhZmVrNWdiR2JIdm9nTyt0OW5zUmtqK0o5L0R3PT0K",
+      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.0/PicCute.app.tar.gz"
     }
   }
 }
