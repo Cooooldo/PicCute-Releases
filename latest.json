@@ -1,19 +1,19 @@
 {
-  "version": "0.9.0",
-  "notes": "- 新增视频格式转换。支持导入 MP4、MOV、M4V 和 WebM，导出 PNG 序列帧、动态 WebP、GIF、APNG 或 Lottie。\n- 视频按 30 帧/秒采样，画面等比缩放至长边最多 1080 像素。PNG 序列按顺序编号并保存到文件夹。\n- GIF、动态 WebP 和 APNG 转 Lottie 时，内嵌图像也按比例缩放至长边最多 1080 像素。",
-  "pub_date": "2026-12-08T05:41:03.042Z",
+  "version": "0.9.1",
+  "notes": "- macOS 版新增独立的「视频转换」入口，支持 MP4、MOV、MKV、WebM 等 16 种视频输入，可导出 MP4、MOV、PAG、Lottie、PNG 序列帧、GIF、WebP 和 APNG。\n- M3U 和 M3U8 可与普通视频一起导入。每个播放列表单独合并为 MP4，其他视频按所选目标格式转换。\n- 图片格式转换恢复 PAG 输出。动图可单独转换为 PAG 或 Lottie，文件夹内的静态图片可按文件名顺序合成为动画。\n- 首次导出 PAG 时需联网从 PAG 官网下载转换组件，之后可离线复用。Lottie 导出不依赖 PAG。",
+  "pub_date": "2026-12-18T04:14:02.215Z",
   "platforms": {
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0k2RXh0cUxacmZYRjZlYjJwek5BVy8rdjYzZnZkRnFTSkRSN1RMZ3dVWHBqNG50enFFZitXUWtiWGRBQTVTbTJHNEhYTWpTVjhmaUpJdkFDNGxXTXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NDYwCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClhpcUhiN09CenJUNE9xaE5CZFlTZ3AveVZBYk5xMVJnMDhpZThNY0lFSXdzNjIybklkTXZNRVEzTDZhZmVrNWdiR2JIdm9nTyt0OW5zUmtqK0o5L0R3PT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.0/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0paOEpka2wzQ1BoN3FCS0JjaGxTRGJ5bU1zVUFJMlVmc2ZUWFFRQUNKY2dWcDlRRG5kSjZTSjdnVmt3NC9GdjQ4OHBxUnFlcUFadXVqcG04Z3RRaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MjQ4CWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CjRoYXhyZ2V0NFpIc0QxSGp6Sk51M1lHVzJFcVU2TkFsWWFsNEROR1M5dnlwOTB6N0VFMVFVSXUwVWIxK3F1c2NoZW9NUFVMOFVQMnlrS2o4dkxxWUFRPT0K",
+      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.1/PicCute.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0k2RXh0cUxacmZYRjZlYjJwek5BVy8rdjYzZnZkRnFTSkRSN1RMZ3dVWHBqNG50enFFZitXUWtiWGRBQTVTbTJHNEhYTWpTVjhmaUpJdkFDNGxXTXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NDYwCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClhpcUhiN09CenJUNE9xaE5CZFlTZ3AveVZBYk5xMVJnMDhpZThNY0lFSXdzNjIybklkTXZNRVEzTDZhZmVrNWdiR2JIdm9nTyt0OW5zUmtqK0o5L0R3PT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.0/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0paOEpka2wzQ1BoN3FCS0JjaGxTRGJ5bU1zVUFJMlVmc2ZUWFFRQUNKY2dWcDlRRG5kSjZTSjdnVmt3NC9GdjQ4OHBxUnFlcUFadXVqcG04Z3RRaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MjQ4CWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CjRoYXhyZ2V0NFpIc0QxSGp6Sk51M1lHVzJFcVU2TkFsWWFsNEROR1M5dnlwOTB6N0VFMVFVSXUwVWIxK3F1c2NoZW9NUFVMOFVQMnlrS2o4dkxxWUFRPT0K",
+      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.1/PicCute.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0k2RXh0cUxacmZYRjZlYjJwek5BVy8rdjYzZnZkRnFTSkRSN1RMZ3dVWHBqNG50enFFZitXUWtiWGRBQTVTbTJHNEhYTWpTVjhmaUpJdkFDNGxXTXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NDYwCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6ClhpcUhiN09CenJUNE9xaE5CZFlTZ3AveVZBYk5xMVJnMDhpZThNY0lFSXdzNjIybklkTXZNRVEzTDZhZmVrNWdiR2JIdm9nTyt0OW5zUmtqK0o5L0R3PT0K",
-      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.0/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0paOEpka2wzQ1BoN3FCS0JjaGxTRGJ5bU1zVUFJMlVmc2ZUWFFRQUNKY2dWcDlRRG5kSjZTSjdnVmt3NC9GdjQ4OHBxUnFlcUFadXVqcG04Z3RRaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MjQ4CWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CjRoYXhyZ2V0NFpIc0QxSGp6Sk51M1lHVzJFcVU2TkFsWWFsNEROR1M5dnlwOTB6N0VFMVFVSXUwVWIxK3F1c2NoZW9NUFVMOFVQMnlrS2o4dkxxWUFRPT0K",
+      "url": "https://ghfast.top/https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.1/PicCute.app.tar.gz"
     }
   }
 }
