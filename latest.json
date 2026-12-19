@@ -1,19 +1,19 @@
 {
-  "version": "0.9.1",
-  "notes": "- macOS 版新增独立的「视频转换」入口，支持 MP4、MOV、MKV、WebM 等 16 种视频输入，可导出 MP4、MOV、PAG、Lottie、PNG 序列帧、GIF、WebP 和 APNG。\n- M3U 和 M3U8 可与普通视频一起导入。每个播放列表单独合并为 MP4，其他视频按所选目标格式转换。\n- 图片格式转换恢复 PAG 输出。动图可单独转换为 PAG 或 Lottie，文件夹内的静态图片可按文件名顺序合成为动画。\n- 首次导出 PAG 时需联网从 PAG 官网下载转换组件，之后可离线复用。Lottie 导出不依赖 PAG。",
-  "pub_date": "2026-12-18T04:14:02.215Z",
+  "version": "0.9.2",
+  "notes": "- 修复双击自定义输出路径时只打开普通文件夹窗口的问题。现在双击路径框和点击下方按钮都会弹出系统目录选择器。\n- 选择器默认定位到当前输出目录。点击「打开」可确认新目录，点击「取消」保留原路径。未选择目录时也可双击路径框。",
+  "pub_date": "2026-12-19T14:30:03.156Z",
   "platforms": {
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0paOEpka2wzQ1BoN3FCS0JjaGxTRGJ5bU1zVUFJMlVmc2ZUWFFRQUNKY2dWcDlRRG5kSjZTSjdnVmt3NC9GdjQ4OHBxUnFlcUFadXVqcG04Z3RRaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MjQ4CWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CjRoYXhyZ2V0NFpIc0QxSGp6Sk51M1lHVzJFcVU2TkFsWWFsNEROR1M5dnlwOTB6N0VFMVFVSXUwVWIxK3F1c2NoZW9NUFVMOFVQMnlrS2o4dkxxWUFRPT0K",
-      "url": "https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.1/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb041Y1lLdVZmTTdiNEVleERvZUtybUUzbnlLUlRvK00yU2d3NnlyTjFaZFRFRHp3aVZIdXd1YWhuNHhkNmdBTHI3Y2d2UmVvWUlOay9MdGtJNXRPZUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNjAyCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6Ci9Fa3FOUmYvRUZUalhsbDFEYXZzb1AwRks3YU5HYVlUQ1loZzhXUFg5NjJJQ29qZFIzNDN4bkZYbVhJSUpFN1FLdUFuS0ZkeVY5amxDUE1OLzVzWENBPT0K",
+      "url": "https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.2/PicCute.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0paOEpka2wzQ1BoN3FCS0JjaGxTRGJ5bU1zVUFJMlVmc2ZUWFFRQUNKY2dWcDlRRG5kSjZTSjdnVmt3NC9GdjQ4OHBxUnFlcUFadXVqcG04Z3RRaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MjQ4CWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CjRoYXhyZ2V0NFpIc0QxSGp6Sk51M1lHVzJFcVU2TkFsWWFsNEROR1M5dnlwOTB6N0VFMVFVSXUwVWIxK3F1c2NoZW9NUFVMOFVQMnlrS2o4dkxxWUFRPT0K",
-      "url": "https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.1/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb041Y1lLdVZmTTdiNEVleERvZUtybUUzbnlLUlRvK00yU2d3NnlyTjFaZFRFRHp3aVZIdXd1YWhuNHhkNmdBTHI3Y2d2UmVvWUlOay9MdGtJNXRPZUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNjAyCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6Ci9Fa3FOUmYvRUZUalhsbDFEYXZzb1AwRks3YU5HYVlUQ1loZzhXUFg5NjJJQ29qZFIzNDN4bkZYbVhJSUpFN1FLdUFuS0ZkeVY5amxDUE1OLzVzWENBPT0K",
+      "url": "https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.2/PicCute.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb0paOEpka2wzQ1BoN3FCS0JjaGxTRGJ5bU1zVUFJMlVmc2ZUWFFRQUNKY2dWcDlRRG5kSjZTSjdnVmt3NC9GdjQ4OHBxUnFlcUFadXVqcG04Z3RRaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MjQ4CWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6CjRoYXhyZ2V0NFpIc0QxSGp6Sk51M1lHVzJFcVU2TkFsWWFsNEROR1M5dnlwOTB6N0VFMVFVSXUwVWIxK3F1c2NoZW9NUFVMOFVQMnlrS2o4dkxxWUFRPT0K",
-      "url": "https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.1/PicCute.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3lIa0dMcVFLb041Y1lLdVZmTTdiNEVleERvZUtybUUzbnlLUlRvK00yU2d3NnlyTjFaZFRFRHp3aVZIdXd1YWhuNHhkNmdBTHI3Y2d2UmVvWUlOay9MdGtJNXRPZUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNjAyCWZpbGU6UGljQ3V0ZS5hcHAudGFyLmd6Ci9Fa3FOUmYvRUZUalhsbDFEYXZzb1AwRks3YU5HYVlUQ1loZzhXUFg5NjJJQ29qZFIzNDN4bkZYbVhJSUpFN1FLdUFuS0ZkeVY5amxDUE1OLzVzWENBPT0K",
+      "url": "https://github.com/Cooooldo/PicCute-Releases/releases/download/v0.9.2/PicCute.app.tar.gz"
     }
   }
 }
